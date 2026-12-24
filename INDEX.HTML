@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>γνῶσις — GNOSIS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&family=GFS+Didot&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+<link rel="stylesheet" href="STYLE/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C94A4A'>γ</text></svg>">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-greek">γνῶσις</div>
+      <div class="brand-latin">GNOSIS</div>
+    </div>
+    <nav class="nav">
+      <button class="nav-item active" data-view="dashboard"><span class="nav-icon">◈</span><span>Overview</span></button>
+      <button class="nav-item" data-view="tasks"><span class="nav-icon">◈</span><span>Tasks</span></button>
+      <button class="nav-item" data-view="organizer"><span class="nav-icon">◈</span><span>Organizer</span></button>
+      <button class="nav-item" data-view="pomodoro"><span class="nav-icon">◈</span><span>Pomodoro</span></button>
+      <button class="nav-item" data-view="center"><span class="nav-icon">◈</span><span>Library</span></button>
+      <button class="nav-item" data-view="insights"><span class="nav-icon">◈</span><span>Insights</span></button>
+      <button class="nav-item" data-view="review"><span class="nav-icon">◈</span><span>Review</span></button>
+    </nav>
+    <div class="user-box">
+      <div class="user-email" id="userEmail">...</div>
+      <div class="user-actions">
+        <button class="btn-icon" id="accountBtn" title="Account">⚙</button>
+        <button class="btn-icon" id="exportBtn" title="Export JSON">⬇</button>
+        <button class="btn-icon" id="importBtn" title="Import JSON">⬆</button>
+      </div>
+      <button class="logout-btn" id="logoutBtn">Sign out</button>
+    </div>
+    <input type="file" id="importFile" accept=".json" hidden>
+  </aside>
+  <main class="main">
+    <header class="topbar"><h1 class="view-title" id="viewTitle">Overview</h1></header>
+    <div class="content" id="content"></div>
+  </main>
+</div>
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-action="close-modal"></div>
+  <div class="modal-card" id="modalCard"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
